@@ -15,7 +15,7 @@ contract DeployGateway is Script {
         vm.startBroadcast();
         gw = new PaymentGateway(IERC20(tokenAddr), IReceiptNFT(receiptAddr), owner, 250);
         PaymentReceipt(receiptAddr).setMinter(address(gw));
-        PaymentReceipt(receiptAddr).setReceiptURI("ipfs://CID_DEL_JSON"); // tu CID del Lab 3
+        PaymentReceipt(receiptAddr).setReceiptURI("ipfs://bafkreig3dmgvshfi7ehdspqnv3xor2rzpvmjeh4ll6msc2hfrk4u5rruvq"); // tu CID del Lab 3
         vm.stopBroadcast();
 
         console.log("PaymentGateway:", address(gw));
